@@ -1,6 +1,6 @@
 Package: MGnifyR
 Type: Package
-Version: 1.99.0
+Version: 2.0.0
 Authors@R: c(
     person(
         given = "Tuomas", family = "Borman",
